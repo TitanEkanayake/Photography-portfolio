@@ -100,6 +100,10 @@ function openCategory(category) {
   modal.style.display = "block";
 }
 
+function closeCategory() {
+  document.getElementById("category-modal").style.display = "none";
+}
+
 // --- NEW FULL VIEW FUNCTIONS ---
 
 function openFullView(src) {
