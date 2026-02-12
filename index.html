@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Timeless by Titan | Photography Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">Timeless by Titan</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="burger">
+        <div class="line1"></div>
+        <div class="line2"></div>
+        <div class="line3"></div>
+      </div>
+    </nav>
+
+    <header id="home">
+      <div class="hero-content">
+        <h1>Where Every Frame Lasts Forever.</h1>
+        <p>Monochrome Photography by Titan</p>
+        <a href="#portfolio" class="btn">View Work</a>
+      </div>
+    </header>
+
+    <section id="portfolio">
+      <div class="container">
+        <div class="section-header">
+          <h2>Selected Works</h2>
+          <p>Shadows, Light, and Everything in Between.</p>
+        </div>
+
+        <div class="gallery">
+          <div class="gallery-item" onclick="openCategory('nature')">
+            <img src="Images/Nature.jpg" alt="Nature Cover" />
+            <div class="overlay"><h3>Nature</h3></div>
+          </div>
+
+          <div class="gallery-item" onclick="openCategory('architecture')">
+            <img src="Images/Architecture.jpg" alt="Architecture Cover" />
+            <div class="overlay"><h3>Architecture</h3></div>
+          </div>
+
+          <div class="gallery-item" onclick="openCategory('fashion')">
+            <img src="Images/Fashion.jpg" alt="Fashion Cover" />
+            <div class="overlay"><h3>Fashion</h3></div>
+          </div>
+        </div>
+
+        <div id="category-modal" class="modal">
+          <span class="close-modal" onclick="closeCategory()">&times;</span>
+          <h2 id="modal-title">Category Name</h2>
+          <div class="modal-grid" id="modal-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-container">
+        <div class="about-text">
+          <h2>About the Artist</h2>
+          <p>
+            Hello, I'm Titan. I believe that a great photograph doesn't just
+            document a moment; it preserves an atmosphere. My work is centered
+            on the
+            <strong>"Timeless"</strong>—the pursuit of those rare, split-second
+            instances where light, emotion, and story align perfectly.
+          </p>
+          <p>
+            Whether I'm shooting high-fashion editorial, the raw energy of a
+            city street, or the quiet grandeur of nature, my goal remains the
+            same: to create imagery that feels as relevant ten years from now as
+            it does today.
+          </p>
+        </div>
+        <div class="about-image">
+          <img src="Images/my.jpg" alt="Titan Photographer" />
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2>Let's Create Together</h2>
+        <p>Available for freelance projects and collaborations.</p>
+        <form
+          class="contact-form"
+          action="https://formsubmit.co/9408ea8ef9d234e17115927df613f9c0"
+          method="POST"
+        >
+          <input type="text" name="_honey" style="display: none" />
+
+          <input type="hidden" name="_captcha" value="false" />
+
+          <input
+            type="text"
+            name="name"
+            placeholder="NAME"
+            required
+            maxlength="100"
+          />
+
+          <input type="email" name="email" placeholder="EMAIL" required />
+
+          <textarea
+            name="message"
+            placeholder="MESSAGE"
+            rows="5"
+            required
+            maxlength="2000"
+          ></textarea>
+
+          <button type="submit" class="btn">SEND ME A MESSAGE</button>
+        </form>
+        <div class="social-links">
+          <a href="https://www.instagram.com/timelessbytitan/">Instagram</a>
+          <a href="mailto:timelessbytitan@gmail.com">Email</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2024 Timeless by Titan. All Rights Reserved.</p>
+    </footer>
+
+    <div id="lightbox" class="lightbox">
+      <span class="close">&times;</span>
+      <img class="lightbox-content" id="lightbox-img" />
+      <div id="caption"></div>
+    </div>
+
+    <div id="full-view-modal" class="full-view-modal" onclick="closeFullView()">
+      <span class="close-full">&times;</span>
+      <img id="full-image" src="" />
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
